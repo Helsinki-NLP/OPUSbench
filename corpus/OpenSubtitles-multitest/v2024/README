@@ -1,0 +1,60 @@
+ Corpus Name: OpenSubtitles-multitest
+     Website: http://opus.nlpl.eu/legacy/OpenSubtitles-multitest-v2024.php
+     Release: v2024
+Release date: Fri Oct 10 01:08:13 EEST 2025
+
+This package is part of OPUSbench - the open collection of machine translation benchmarks
+OPUS Website: http://opus.nlpl.eu/bench
+
+Please <a href="http://opus.lingfil.uu.se/LREC2012.txt">cite the following article</a> if you use the OPUS packages and downloads in your own work:<br/> J. Tiedemann, 2012, <a href="http://www.lrec-conf.org/proceedings/lrec2012/pdf/463_Paper.pdf"><i>Parallel Data, Tools and Interfaces in OPUS.</i></a> In Proceedings of the 8th International Conference on Language Resources and Evaluation (LREC 2012)<br/>
+
+This is the multiparallel test set collection of the OpenSubtitles v2024 parallel corpus derived from  http://www.opensubtitles.org/. It includes a carefully selected set of heldout subtitles from movies and TV episodes released in 2024 aligned across all available languages with synchronized alignments across all languages.IMPORTANT: If you use the OpenSubtitle corpus: Please, add a link to http://www.opensubtitles.org/ to your website and to your reports and publications produced with the data!
+
+-----------------------------
+xml ....... tokenized corpus and sentence alignments
+raw ....... untokenized corpus in XML
+mono ...... monolingual text files
+freq ...... token frequencies
+-----------------------------
+Files in this release
+-----------------------------
+OpenSubtitles-multitest/v2024/raw/ar.zip
+OpenSubtitles-multitest/v2024/raw/bg.zip
+OpenSubtitles-multitest/v2024/raw/cs.zip
+OpenSubtitles-multitest/v2024/raw/da.zip
+OpenSubtitles-multitest/v2024/raw/de.zip
+OpenSubtitles-multitest/v2024/raw/el.zip
+OpenSubtitles-multitest/v2024/raw/en.zip
+OpenSubtitles-multitest/v2024/raw/es.zip
+OpenSubtitles-multitest/v2024/raw/et.zip
+OpenSubtitles-multitest/v2024/raw/fa.zip
+OpenSubtitles-multitest/v2024/raw/fi.zip
+OpenSubtitles-multitest/v2024/raw/fr.zip
+OpenSubtitles-multitest/v2024/raw/he.zip
+OpenSubtitles-multitest/v2024/raw/hi.zip
+OpenSubtitles-multitest/v2024/raw/hr.zip
+OpenSubtitles-multitest/v2024/raw/hu.zip
+OpenSubtitles-multitest/v2024/raw/id.zip
+OpenSubtitles-multitest/v2024/raw/it.zip
+OpenSubtitles-multitest/v2024/raw/ko.zip
+OpenSubtitles-multitest/v2024/raw/lt.zip
+OpenSubtitles-multitest/v2024/raw/lv.zip
+OpenSubtitles-multitest/v2024/raw/ms.zip
+OpenSubtitles-multitest/v2024/raw/nl.zip
+OpenSubtitles-multitest/v2024/raw/no.zip
+OpenSubtitles-multitest/v2024/raw/pl.zip
+OpenSubtitles-multitest/v2024/raw/pt_BR.zip
+OpenSubtitles-multitest/v2024/raw/pt.zip
+OpenSubtitles-multitest/v2024/raw/ro.zip
+OpenSubtitles-multitest/v2024/raw/ru.zip
+OpenSubtitles-multitest/v2024/raw/sk.zip
+OpenSubtitles-multitest/v2024/raw/sl.zip
+OpenSubtitles-multitest/v2024/raw/sr.zip
+OpenSubtitles-multitest/v2024/raw/sv.zip
+OpenSubtitles-multitest/v2024/raw/ta.zip
+OpenSubtitles-multitest/v2024/raw/te.zip
+OpenSubtitles-multitest/v2024/raw/tr.zip
+OpenSubtitles-multitest/v2024/raw/uk.zip
+OpenSubtitles-multitest/v2024/raw/vi.zip
+OpenSubtitles-multitest/v2024/raw/zh_CN.zip
+OpenSubtitles-multitest/v2024/raw/zh_TW.zip
